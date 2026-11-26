@@ -86,6 +86,12 @@ export interface Acr {
 
 export interface KeycloakInitOptions {
   /**
+   * A redirect back from the server to process instead of the current page URL, e.g. one an app
+   * received as a deep link after its process was restarted during login.
+   */
+  callbackUrl?: string
+
+  /**
    * Adds a [cryptographic nonce](https://en.wikipedia.org/wiki/Cryptographic_nonce)
    * to verify that the authentication response matches the request.
    * @default true
